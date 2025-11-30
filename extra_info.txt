@@ -1,0 +1,3 @@
+This class validates a list of user inputs by checking 
+if each value is a valid positive integer. It returns a 
+new list containing only the valid numbers.
